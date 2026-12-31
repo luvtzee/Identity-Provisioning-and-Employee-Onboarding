@@ -175,7 +175,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Microsoft Entra ID Provisioning
 
-![Entra ID](evidence/entra-provisioning.png)
+![Entra ID](https://github.com/luvtzee/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/entraid%20%20provisioning.png)
 
 ### Microsoft Defender Access Assignment
 
