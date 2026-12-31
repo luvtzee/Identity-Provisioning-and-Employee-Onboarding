@@ -187,7 +187,7 @@ The following validation activities were performed before closing onboarding req
 
 ### Qualys User Provisioning
 
-![Qualys](evidence/qualys-provisioning.png)
+![Qualys](https://github.com/luvtzee/Identity-Provisioning-and-Employee-Onboarding/blob/main/Project%20Evidence/qualys%20%20provisioning.png)
 
 ### Action1 User Provisioning
 
